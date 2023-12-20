@@ -10,3 +10,7 @@ Some are more interesting or useful than others, but it should give you a bit of
 ## [srsrssrsbot](https://github.com/Lonami/srsrssrsbot)
 
 A **s**e**r**iou**s rss r**u**s**t **bot**. No apologies with respect to the name. Made by the developers of grammers.
+
+## [Talon](https://github.com/TheRustyPickle/Talon)
+
+A GUI app to generate analytics from public Telegram chat on-demand.
