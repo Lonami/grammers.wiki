@@ -14,3 +14,7 @@ A **s**e**r**iou**s rss r**u**s**t **bot**. No apologies with respect to the nam
 ## [Talon](https://github.com/TheRustyPickle/Talon)
 
 A GUI app to generate analytics from public Telegram chat on-demand.
+
+## [telegram-onedrive](https://github.com/hlf20010508/telegram-onedrive)
+
+A Telegram Bot to transfer files to OneDrive. No file size limitation. Restricted content supported. Doesn't occupy local space.
